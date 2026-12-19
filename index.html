@@ -25,11 +25,12 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Jost:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Jost:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Jost:wght@400;500;600&family=Playfair+Display:wght@500;600&display=swap"></noscript>
 <style>
 /* Diseño: los colores y la tipografía de la tarjeta de visita (azul, rosa, azul marino, serif elegante). Página clara, una sola paleta. */
 :root{
-  --bg:#FFFFFF; --soft:#EEF4FB; --blue:#0A6CC4; --blue-2:#A9C9E9; --pink:#D5368A; --navy:#1A2A5E; --muted:#51618A; --line:#DCE6F2;
+  --bg:#FFFFFF; --soft:#EEF4FB; --blue:#0A6CC4; --blue-2:#A9C9E9; --pink:#C42A7B; --navy:#1A2A5E; --muted:#51618A; --line:#DCE6F2;
   --display:'Playfair Display',Georgia,serif; --body:'Jost','Segoe UI',sans-serif; --script:'Dancing Script','Segoe Script',cursive;
   color-scheme:light;
 }
@@ -203,7 +204,7 @@ section.block{padding:76px 0}
 <section class="block alt" id="equipo"><div class="wrap">
   <div class="head"><div class="kick">Quién soy</div><h2>Quién te atiende</h2><div class="rule"></div></div>
   <div class="about">
-    <img alt="" aria-hidden="true" src="img/logo.jpg" loading="lazy" decoding="async">
+    <img alt="" aria-hidden="true" width="388" height="414" src="img/logo.jpg" loading="lazy" decoding="async">
     <div>
       <h3>Cristina Romero Ambrojo</h3>
       <small>Podóloga colegiada · Nº col. 838450431 · Seguro de responsabilidad civil</small>
