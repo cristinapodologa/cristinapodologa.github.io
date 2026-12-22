@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: http://www.xn--cristinapodologa-nsb.es/sitemap.xml
