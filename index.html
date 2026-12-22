@@ -21,7 +21,7 @@
 <meta property="og:image:alt" content="Logotipo de Cristina Romero, podóloga: un pie con una rama de hojas rosas">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"MedicalBusiness","name":"Cristina Romero Ambrojo · Podóloga a domicilio","description":"Podóloga colegiada con atención a domicilio en Madrid, Siruela y alrededores.","url":"http://www.xn--cristinapodologa-nsb.es/","image":"http://www.xn--cristinapodologa-nsb.es/img/logo.jpg","telephone":"+34636595452","email":"cristinaromeroambrojo@gmail.com","medicalSpecialty":"Podiatric","areaServed":[{"@type":"City","name":"Madrid"},{"@type":"City","name":"Siruela"}],"founder":{"@type":"Person","name":"Cristina Romero Ambrojo","jobTitle":"Podóloga"}}
+{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "http://www.xn--cristinapodologa-nsb.es/#web", "url": "http://www.xn--cristinapodologa-nsb.es/", "name": "Cristina Romero Ambrojo · Podóloga a domicilio", "inLanguage": "es"}, {"@type": "MedicalBusiness", "@id": "http://www.xn--cristinapodologa-nsb.es/#negocio", "name": "Cristina Romero Ambrojo · Podóloga a domicilio", "description": "Podóloga colegiada con atención a domicilio en Madrid, Siruela y alrededores.", "url": "http://www.xn--cristinapodologa-nsb.es/", "image": "http://www.xn--cristinapodologa-nsb.es/img/logo.jpg", "telephone": "+34636595452", "email": "cristinaromeroambrojo@gmail.com", "areaServed": [{"@type": "City", "name": "Madrid"}, {"@type": "City", "name": "Siruela", "containedInPlace": {"@type": "AdministrativeArea", "name": "Badajoz"}}], "founder": {"@type": "Person", "name": "Cristina Romero Ambrojo", "jobTitle": "Podóloga"}, "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Servicios de podología a domicilio", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Quiropodia", "description": "Cuidado general del pie: corte de uñas, eliminación de durezas y callos, e hidratación de la piel."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cuidado de uñas", "description": "Corte y fresado, uñas gruesas o dañadas, y consejos para mantenerlas sanas."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Uñas encarnadas", "description": "Alivio del dolor y tratamiento para que la uña deje de clavarse. Si necesitas cirugía, te derivo."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Durezas y callos", "description": "Los elimino con cuidado y busco qué los causa para que no vuelvan."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Estudio de la pisada", "description": "Observo cómo apoyas y camina tu pie para detectar sobrecargas y orientarte en calzado y plantillas."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Podología deportiva y lesiones", "description": "Valoración y tratamiento de lesiones del pie en personas que caminan, corren o entrenan."}}]}}, {"@type": "FAQPage", "@id": "http://www.xn--cristinapodologa-nsb.es/#preguntas", "mainEntity": [{"@type": "Question", "name": "¿Qué material llevas?", "acceptedAnswer": {"@type": "Answer", "text": "Llevo el instrumental y todo lo necesario para la visita. No tienes que preparar nada especial, solo una silla cómoda y buena luz."}}, {"@type": "Question", "name": "¿Duele el tratamiento?", "acceptedAnswer": {"@type": "Answer", "text": "La mayoría de tratamientos no duelen. Si hay una zona sensible, te lo comento antes y trabajo con calma."}}, {"@type": "Question", "name": "¿Cada cuánto tengo que venir?", "acceptedAnswer": {"@type": "Answer", "text": "Depende de cada persona. Al final de la primera visita te digo cada cuánto conviene repetir."}}, {"@type": "Question", "name": "¿En qué zonas trabajas?", "acceptedAnswer": {"@type": "Answer", "text": "En Madrid, en Siruela y alrededores. Si tu pueblo o barrio no aparece, escríbeme y lo vemos."}}, {"@type": "Question", "name": "¿Cómo pido cita con una podóloga a domicilio?", "acceptedAnswer": {"@type": "Answer", "text": "Escríbeme por WhatsApp o llámame al 636 595 452. También puedes rellenar el formulario de esta página, que te prepara el mensaje."}}, {"@type": "Question", "name": "¿Puedo pedir la visita para un familiar?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Al pedir cita, dime para quién es y si tiene problemas de movilidad, toma medicación o hay algo que deba saber."}}, {"@type": "Question", "name": "¿Tratas uñas encarnadas en casa?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, alivio el dolor y trato la uña para que deje de clavarse. Si necesitas cirugía, te derivo."}}, {"@type": "Question", "name": "¿Y si hace falta otro especialista?", "acceptedAnswer": {"@type": "Answer", "text": "Si veo algo que debe revisar un médico o un cirujano, te lo explico y te recomiendo a quién acudir."}}]}]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -90,14 +90,14 @@ nav a:hover{color:var(--blue)}
 .chip{display:flex;gap:14px;align-items:center;font-size:18px}
 .chip b{color:var(--blue);font-weight:600;display:block;font-size:19px;line-height:1.25}
 @media (max-width:900px){.hero{padding:40px 0 56px}.hero .wrap{grid-template-columns:1fr;gap:24px}.logo-box img{width:200px}}
-@media (max-width:640px){.who,.hero .wrap>div>.rule{display:none}.hero h1{margin-top:12px}.torn.a{width:80px;height:42px}.logo-box img{width:170px}}
+@media (max-width:640px){.who,.who-sub,.hero .wrap>div>.rule{display:none}.hero h1{margin-top:12px}.torn.a{width:80px;height:42px}.logo-box img{width:170px}}
 </style>
 <section class="hero" id="inicio"><i class="torn a"></i><i class="torn b"></i><div class="wrap">
   <div>
     <div class="who">Cristina Romero<br>Ambrojo</div>
     <div class="rule"></div>
     <div class="who-sub">PODÓLOGA</div>
-    <h1>Atención podológica a domicilio</h1>
+    <h1>Podóloga a domicilio en Madrid y Siruela</h1>
     <p class="lead">Voy a tu casa con todo el material para cuidar tus pies, con calma, con experiencia y sin que tengas que desplazarte.</p>
     <div class="cta"><a class="btn" href="#cita">Pedir cita</a><a class="btn ghost" href="#servicios">Ver servicios</a></div>
     <div class="chips">
@@ -125,7 +125,7 @@ section.block{padding:76px 0}
 @media (max-width:560px){.services{grid-template-columns:1fr}}
 </style>
 <section class="block" id="servicios"><div class="wrap">
-  <div class="head"><div class="kick">Servicios</div><h2>Qué hago en tu casa</h2><div class="rule"></div><p>Cada visita empieza con una exploración. Te digo qué necesitas y qué no.</p></div>
+  <div class="head"><div class="kick">Servicios</div><h2>Servicios de podología a domicilio</h2><div class="rule"></div><p>Cada visita empieza con una exploración. Te digo qué necesitas y qué no.</p></div>
   <div class="services">
     <div class="svc"><span class="ico pink"><svg viewBox="0 0 24 24"><path d="M5 19C5 9 11 4 20 4c0 9-5 15-15 15z"/></svg></span><h3>Quiropodia</h3><p>Cuidado general del pie: corte de uñas, eliminación de durezas y callos, e hidratación de la piel.</p></div>
     <div class="svc"><span class="ico pink"><svg viewBox="0 0 24 24"><path d="M5 19C5 9 11 4 20 4c0 9-5 15-15 15z"/></svg></span><h3>Cuidado de uñas</h3><p>Corte y fresado, uñas gruesas o dañadas, y consejos para mantenerlas sanas.</p></div>
@@ -215,13 +215,19 @@ section.block{padding:76px 0}
 </div></section>
 
 <style>
-.zones{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
-.zones li{background:var(--soft);border:1.5px solid var(--blue-2);border-radius:999px;padding:9px 20px;font-weight:500;color:var(--blue)}
+.places{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.places div{background:var(--soft);border-radius:20px;padding:24px}
+.places h3{font-size:22px;margin-bottom:8px}
+.places p{color:var(--muted);font-size:16.5px}
+@media (max-width:640px){.places{grid-template-columns:1fr}}
 .zone-note{margin-top:22px;color:var(--muted);max-width:62ch}
 </style>
 <section class="block" id="zona"><div class="wrap">
-  <div class="head"><div class="kick">Zona</div><h2>Dónde trabajo</h2><div class="rule"></div><p>Atiendo a domicilio en Madrid, en Siruela y en los pueblos de alrededor.</p></div>
-  <ul class="zones"><li>Madrid</li><li>Siruela</li><li>Alrededores</li></ul>
+  <div class="head"><div class="kick">Zona</div><h2>Podología a domicilio en Madrid y en Siruela</h2><div class="rule"></div><p>Voy a tu casa en Madrid, en Siruela (Badajoz) y en los pueblos de alrededor.</p></div>
+  <div class="places">
+    <div><h3>Podóloga a domicilio en Madrid</h3><p>Quiropodia, uñas encarnadas, durezas y estudio de la pisada sin cruzar la ciudad ni esperar en una sala. Dime tu barrio al pedir cita.</p></div>
+    <div><h3>Podóloga a domicilio en Siruela y alrededores</h3><p>Los mismos cuidados en tu casa, en Siruela y en los pueblos cercanos de Badajoz. Dime tu pueblo y buscamos día.</p></div>
+  </div>
   <p class="zone-note">Si no estás seguro de si llego a tu zona, escríbeme y lo vemos.</p>
 </div></section>
 
@@ -242,6 +248,9 @@ details p{margin-top:10px;color:var(--muted)}
     <details><summary>¿Duele el tratamiento?</summary><p>La mayoría de tratamientos no duelen. Si hay una zona sensible, te lo comento antes y trabajo con calma.</p></details>
     <details><summary>¿Cada cuánto tengo que venir?</summary><p>Depende de cada persona. Al final de la primera visita te digo cada cuánto conviene repetir.</p></details>
     <details><summary>¿En qué zonas trabajas?</summary><p>En Madrid, en Siruela y alrededores. Si tu pueblo o barrio no aparece, escríbeme y lo vemos.</p></details>
+    <details><summary>¿Cómo pido cita con una podóloga a domicilio?</summary><p>Escríbeme por WhatsApp o llámame al 636 595 452. También puedes rellenar el formulario de esta página, que te prepara el mensaje.</p></details>
+    <details><summary>¿Puedo pedir la visita para un familiar?</summary><p>Sí. Al pedir cita, dime para quién es y si tiene problemas de movilidad, toma medicación o hay algo que deba saber.</p></details>
+    <details><summary>¿Tratas uñas encarnadas en casa?</summary><p>Sí, alivio el dolor y trato la uña para que deje de clavarse. Si necesitas cirugía, te derivo.</p></details>
     <details><summary>¿Y si hace falta otro especialista?</summary><p>Si veo algo que debe revisar un médico o un cirujano, te lo explico y te recomiendo a quién acudir.</p></details>
   </div>
 </div></section>
@@ -269,8 +278,8 @@ textarea{min-height:84px;resize:vertical}
   <div class="contact">
     <div class="head" style="margin:0"><div class="kick">Contacto</div><h2>Pide tu cita a domicilio</h2><div class="rule"></div><p>Rellena el formulario y te preparo el mensaje para enviármelo por WhatsApp. También puedes llamarme o escribirme un correo.</p></div>
     <ul>
-      <li><span class="ico blue"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11 11 0 003.5.56 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.2.2 2.4.56 3.5a1 1 0 01-.25 1z"/></svg></span><div><b>636 595 452</b><span class="sub">Llamadas y WhatsApp</span></div></li>
-      <li><span class="ico blue"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 011 1v12a1 1 0 01-1 1H3a1 1 0 01-1-1V6a1 1 0 011-1zm9 8L4.5 7.5v1.2L12 14l7.5-5.3V7.5z"/></svg></span><div><b style="font-size:19px;font-weight:500">cristinaromeroambrojo@gmail.com</b></div></li>
+      <li><span class="ico blue"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11 11 0 003.5.56 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.2.2 2.4.56 3.5a1 1 0 01-.25 1z"/></svg></span><div><b><a href="tel:+34636595452">636 595 452</a></b><span class="sub">Llamadas y WhatsApp</span></div></li>
+      <li><span class="ico blue"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 011 1v12a1 1 0 01-1 1H3a1 1 0 01-1-1V6a1 1 0 011-1zm9 8L4.5 7.5v1.2L12 14l7.5-5.3V7.5z"/></svg></span><div><b style="font-size:19px;font-weight:500"><a href="mailto:cristinaromeroambrojo@gmail.com">cristinaromeroambrojo@gmail.com</a></b></div></li>
       <li><span class="ico blue"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg></span><div><b style="font-size:20px;font-weight:500">Madrid, Siruela y alrededores</b></div></li>
       <li><span class="ico blue"><svg viewBox="0 0 24 24"><path d="M12 3L1 9l11 6 9-4.9V17h2V9zM5 13.2v4L12 21l7-3.8v-4L12 17z"/></svg></span><div><b style="font-size:20px">Podóloga colegiada</b><span class="sub">Nº de colegiada 838450431</span></div></li>
     </ul>
